@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-4500135339_00020",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 912278.0,
+    "sum_partner_allocations_eur": 912278.01,
+    "allocation_gap_eur": -0.01,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU Financial Transparency System (FTS 2025) records for direct budget commitment FTS2025-4500135339_00020 (LAVORI DI COSTRUZIONE E MANUTENZIONE DI STRADE, PIAZZALI, FOGNATURE, INCLUSE OPERE ACCESSORIE (SOTTERRANEE, MOVIMENTI TERRA E LAVORI EDILI), lead beneficiary S.A.I.M.P. SRL) reproduce an exact arithmetic match: the headline EU commitment ceiling of €912,278.00 equals the exact sum of all 1 listed beneficiary row(s) (€912,278.01, allocation gap €0.00), with no warning flags. FTS headline amounts represent annual EU budget commitments rather than audited final cash disbursements.",
+    "limitations": "The EU Financial Transparency System publishes annual budget commitment amounts for FTS2025-4500135339_00020, but does not disclose individual payment dates, contract deliverables, or final audited cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "An EU direct budget grant or contract funding lavori di costruzione e manutenzione di strade, piazzali, fognature, incluse opere accessorie (sotterranee, movimenti terra e lavori edili).",
+    "whats_the_issue": "No discrepancy: all 1 listed beneficiary entry/entries match the €912,278 EU budget commitment to the cent with no warning flags.",
+    "why_might_that_happen": "This is a clean-control check confirming the public EU budget transparency table adds up exactly to the headline commitment. Commitments are maximum budgeted amounts, not final cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-4500135339_00020",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

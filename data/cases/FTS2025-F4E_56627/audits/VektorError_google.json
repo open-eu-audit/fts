@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-F4E_56627",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.1"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 520000.0,
+    "sum_partner_allocations_eur": 130031.37,
+    "allocation_gap_eur": 389968.63,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "high",
+    "summary": "Official EU FTS record FTS2025-F4E_56627 (MISSIONS SERVICES) lists a €520,000.00 provisional/framework commitment with €130,031.37 shown across 1 published beneficiary row(s) (difference €389,968.63). Under Official EU Accounting Rule EU-R7, FTS Column Y explicitly states that beneficiary amounts reflect only actual payments made up to publication (sub-€15,000 payees and subsequent payments are excluded under EU Financial Regulation Art. 38). Commitment totals are maximum ceilings, not necessarily final disbursed cash.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
+  },
+  "plain_english": {
+    "what_is_this": "An EU direct budget grant or contract funding missions services.",
+    "whats_the_issue": "Provisional EU framework commitment (€520k total) showing €130k in published payments to date.",
+    "why_might_that_happen": "Under EU Accounting Rule EU-R7, the Commission's official spreadsheet states only published payments to date appear; smaller payees under €15,000 and later payments are excluded by law."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-F4E_56627",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-POL_79800",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.1"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 236595.0,
+    "sum_partner_allocations_eur": 254617.34,
+    "allocation_gap_eur": -18022.34,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "grant_amendment_or_unused_ceiling",
+    "confidence": "high",
+    "summary": "Official EU FTS record FTS2025-POL_79800 (CLEANING AND RELATED SERVICES) lists a €236,595.00 revised total commitment (Col W) after a documented Col V amendment of €-18,022.00, while original beneficiary rows (Col R) sum to €254,617.34 across 1 row(s) (difference €-18,022.34). Under Official EU Accounting Rule EU-R2, the beneficiary sum matches the original contracted amount (Col U) and the difference reflects the recorded Col V budget adjustment rather than an unexplained gap. Commitment ceilings are maximum legal obligations, not cash already disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
+  },
+  "plain_english": {
+    "what_is_this": "An EU direct budget grant or contract funding cleaning and related services.",
+    "whats_the_issue": "EU direct commitment (€237k after a recorded budget adjustment); original beneficiary rows total €255k.",
+    "why_might_that_happen": "Under EU Accounting Rule EU-R2, the difference matches a documented budget amendment recorded in Column V of the same official EU spreadsheet."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-POL_79800",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

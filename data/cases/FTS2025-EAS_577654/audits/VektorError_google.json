@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-EAS_577654",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-30",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 407120.0,
+    "sum_partner_allocations_eur": 0.0,
+    "allocation_gap_eur": 407120.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "missing_or_incomplete_data",
+    "confidence": "high",
+    "summary": "Official EU records for EU Financial Transparency System (FTS 2025) grant FTS2025-EAS_577654 (GENERATOR MAINTENANCE — GENERATOR MAINTENANCE, coordinated by BOUYGUES CONSTRUCTION NIGERIA LIMITED) publish a maximum EU grant ceiling of €407,120.00 across 2 listed partner row(s), but record €0.00 in individual partner EU contributions (reproduced allocation gap €407,120.00, 100.0%). In legacy EU open-data exports, missing per-partner euro figures reflect incomplete table reporting rather than evidence of unspent or missing cash. Headline ceilings represent maximum EU commitments, not audited final disbursements.",
+    "limitations": "The public EU Financial Transparency System (FTS 2025) record for FTS2025-EAS_577654 lists participating organisations without publishing individual partner EU contribution amounts, and does not disclose final settled cash disbursements or grant amendments."
+  },
+  "plain_english": {
+    "what_is_this": "A 2-entry EU direct budget grant or contract funding generator maintenance.",
+    "whats_the_issue": "The public table lists 2 partners and a €407,120 EU ceiling, but leaves all individual partner euro amounts blank.",
+    "why_might_that_happen": "Older EU public data exports often publish the headline project ceiling while omitting per-partner funding breakdowns. This is an incomplete public record, not proof of missing money."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-EAS_577654",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

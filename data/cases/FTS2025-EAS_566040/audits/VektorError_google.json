@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-EAS_566040",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.1"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3498664.0,
+    "sum_partner_allocations_eur": 1895272.37,
+    "allocation_gap_eur": 1603391.63,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "high",
+    "summary": "Official EU FTS record FTS2025-EAS_566040 (SCS6 - ELECTRABEL -) lists a €3,498,664.00 provisional/framework commitment with €1,895,272.37 shown across 3 published beneficiary row(s) (difference €1,603,391.63). Under Official EU Accounting Rule EU-R7, FTS Column Y explicitly states that beneficiary amounts reflect only actual payments made up to publication (sub-€15,000 payees and subsequent payments are excluded under EU Financial Regulation Art. 38). Commitment totals are maximum ceilings, not necessarily final disbursed cash.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
+  },
+  "plain_english": {
+    "what_is_this": "A 3-entry EU direct budget grant or contract funding scs6 - electrabel - eeas/scs.6/2024/uca 24/039 - fourniture d'énergie électrique verte haute tension et basse tension pour les bâtiments des institutions européennes et des entités participantes.",
+    "whats_the_issue": "Provisional EU framework commitment (€3.50M total) showing €1.90M in published payments to date.",
+    "why_might_that_happen": "Under EU Accounting Rule EU-R7, the Commission's official spreadsheet states only published payments to date appear; smaller payees under €15,000 and later payments are excluded by law."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "EU Financial Transparency System (FTS 2025) Portal — FTS2025-EAS_566040",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

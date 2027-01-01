@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "FTS2025-ASO_235920",
+  "programme": "FTS",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "ai_auditor_cli"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "gemini-2.5-pro",
+    "prompt_version": "1.1"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 103834.0,
+    "sum_partner_allocations_eur": 110939.4,
+    "allocation_gap_eur": -7105.4,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "grant_amendment_or_unused_ceiling",
+    "confidence": "high",
+    "summary": "Official EU FTS record FTS2025-ASO_235920 (LANGUAGE LESSONS SERVICES GROUPS) lists a €103,834.00 revised total commitment (Col W) after a documented Col V amendment of €-7,106.00, while original beneficiary rows (Col R) sum to €110,939.40 across 2 row(s) (difference €-7,105.40). Under Official EU Accounting Rule EU-R2, the beneficiary sum matches the original contracted amount (Col U) and the difference reflects the recorded Col V budget adjustment rather than an unexplained gap. Commitment ceilings are maximum legal obligations, not cash already disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
+  },
+  "plain_english": {
+    "what_is_this": "EU FTS project: LANGUAGE LESSONS SERVICES GROUPS 2025",
+    "whats_the_issue": "EU direct commitment (€104k after a recorded budget adjustment); original beneficiary rows total €111k.",
+    "why_might_that_happen": "Under EU Accounting Rule EU-R2, the difference matches a documented budget amendment recorded in Column V of the same official EU spreadsheet."
+  },
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/budget/financial-transparency-system/index.html",
+      "title": "Official EU FTS Record — LANGUAGE LESSONS SERVICES GROUPS",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-31"
+    }
+  ]
+}
